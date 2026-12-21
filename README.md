@@ -5,7 +5,7 @@
 Материал: рассказы и повести о Алисе Селезнёвой, объединённые в один файл
 Инструменты: Python, re, chardet, collections, plotly
 
-![Карта путешествий Алисы](figures)
+![Карта путешествий Алисы]([figures](https://github.com/ecocity-coder/alisa_planets/blob/main/figures/2026-03-18_12-57-17.png))
 
 ---
 
